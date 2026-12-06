@@ -1,9 +1,9 @@
 import cv2
 from ultralytics import YOLO
 
-MODEL = "best.pt"
-VIDEO = "video.mp4"
-OUT = "output.mp4"
+MODEL = "./out_models/best.pt"
+VIDEO = "feeds/video7.mp4"
+OUT = "video7_out.mp4"
 
 model = YOLO(MODEL)
 cap = cv2.VideoCapture(VIDEO)
@@ -21,3 +21,6 @@ while True:
 cap.release()
 writer.release()
 print("saved", OUT)
+
+
+

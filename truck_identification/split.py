@@ -1,6 +1,8 @@
+# It will create train/, valid/ and .yaml file for the further training process
+
 import os, shutil, re
 
-SRC = "annot"            # folder containing images/ and labels/
+SRC = "./annot/for_train/2wet_dry_dark"            # folder containing images/ and labels/
 OUT = "dataset"
 VAL_FRACTION = 0.2
 

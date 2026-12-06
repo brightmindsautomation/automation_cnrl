@@ -1,7 +1,7 @@
 import cv2
 
-SRC = "./feeds/video3_wet.mkv"
-DST = "./feeds/video3_wet.mp4"
+SRC = "./feeds/video7.mkv"
+DST = "./feeds/video7.mp4"
 
 cap = cv2.VideoCapture(SRC)
 if not cap.isOpened():
